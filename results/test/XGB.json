@@ -1,0 +1,21 @@
+{
+    "Model name": "XGBClassifier",
+    "Version name": "XGB",
+    "Threshold": 0.23,
+    "precision": 0.4924406047516199,
+    "recall": 0.8113879003558719,
+    "f1": 0.6129032258064516,
+    "roc_auc": 0.8347259419598635,
+    "pr_auc": 0.65985157371542,
+    "cost configuration": {
+        "cost of fn": 100,
+        "cost of fp": 30
+    },
+    "total_cost": 12350,
+    "confusion matrix": {
+        "False positive": 235,
+        "True positive": 228,
+        "True negative": 541,
+        "False negative": 53
+    }
+}
